@@ -1,0 +1,70 @@
+[
+  {
+    "id": "STD1",
+    "name": "มาตรฐานข้าวขาว",
+    "createDate": "2024-01-01",
+    "standardData": [
+      {
+        "key": "whole",
+        "name": "ข้าวเต็มเมล็ด",
+        "maxLength": 10,
+        "minLength": 6,
+        "conditionMax": "LE",
+        "conditionMin": "GE",
+        "shape": ["wholegrain"]
+      },
+      {
+        "key": "broken_large",
+        "name": "ข้าวหักใหญ่",
+        "maxLength": 6,
+        "minLength": 4,
+        "conditionMax": "LT",
+        "conditionMin": "GE",
+        "shape": ["broken"]
+      },
+      {
+        "key": "broken_small",
+        "name": "ข้าวหักทั่วไป",
+        "maxLength": 4,
+        "minLength": 0,
+        "conditionMax": "LT",
+        "conditionMin": "GE",
+        "shape": ["broken"]
+      }
+    ]
+  },
+  {
+    "id": "STD2",
+    "name": "มาตรฐานข้าวพรีเมียม",
+    "createDate": "2024-01-02",
+    "standardData": [
+      {
+        "key": "whole",
+        "name": "ข้าวเต็มเมล็ดพรีเมียม",
+        "maxLength": 10,
+        "minLength": 7,
+        "conditionMax": "LE",
+        "conditionMin": "GE",
+        "shape": ["wholegrain"]
+      },
+      {
+        "key": "broken_large",
+        "name": "ข้าวหักใหญ่พรีเมียม",
+        "maxLength": 7,
+        "minLength": 5,
+        "conditionMax": "LT",
+        "conditionMin": "GE",
+        "shape": ["broken"]
+      },
+      {
+        "key": "broken_small",
+        "name": "ข้าวหักทั่วไปพรีเมียม",
+        "maxLength": 5,
+        "minLength": 0,
+        "conditionMax": "LT",
+        "conditionMin": "GE",
+        "shape": ["broken"]
+      }
+    ]
+  }
+]

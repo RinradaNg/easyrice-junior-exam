@@ -1,0 +1,12 @@
+[
+  { "length": 7.12, "weight": 0.0181, "shape": "wholegrain", "type": "white" },
+  { "length": 6.95, "weight": 0.0179, "shape": "wholegrain", "type": "white" },
+  { "length": 7.08, "weight": 0.0183, "shape": "wholegrain", "type": "white" },
+  { "length": 6.44, "weight": 0.0175, "shape": "wholegrain", "type": "yellow" },
+  { "length": 6.28, "weight": 0.0171, "shape": "wholegrain", "type": "chalky" },
+  { "length": 6.73, "weight": 0.0180, "shape": "wholegrain", "type": "red" },
+  { "length": 5.92, "weight": 0.0172, "shape": "broken", "type": "white" },
+  { "length": 5.61, "weight": 0.0168, "shape": "broken", "type": "white" },
+  { "length": 5.12, "weight": 0.0159, "shape": "broken", "type": "damage" },
+  { "length": 5.33, "weight": 0.0162, "shape": "broken", "type": "glutinous" }
+]

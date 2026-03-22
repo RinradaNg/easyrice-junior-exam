@@ -1,0 +1,111 @@
+:root {
+  /* EASYRICE Color Palette */
+  --primary: #007d3c;
+  --text: #4b5563;
+  --text-h: #111827;
+  --bg: #f9fafb;
+  --card-bg: #ffffff;
+  --border: #e5e7eb;
+  --code-bg: #f3f4f6;
+  --accent: #007d3c;
+  --shadow: rgba(0, 0, 0, 0.05) 0px 4px 12px;
+
+  /* Typography */
+  --sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --heading: 'Inter', system-ui, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ลบตัวล็อคความกว้างออกเพื่อให้เป็น Web App เต็มจอ */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-align: left; /* เปลี่ยนจาก center เป็น left ให้เหมาะกับหน้าฟอร์ม */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden; /* กันจอล้นด้านข้าง */
+  background-color: var(--bg);
+}
+
+/* Typography Scale */
+h1, h2, h3, h4 {
+  font-family: var(--heading);
+  font-weight: 600;
+  color: var(--text-h);
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+/* Ant Design Custom Overrides (เพื่อให้เข้ากับหน้าเว็บ) */
+.ant-card {
+  border-radius: 12px !important;
+  border: 1px solid var(--border) !important;
+}
+
+.ant-btn-primary {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+  box-shadow: 0 4px 10px rgba(0, 125, 60, 0.2) !important;
+}
+
+.ant-btn-primary:hover {
+  background-color: #006330 !important;
+  border-color: #006330 !important;
+}
+
+/* Utilities */
+code {
+  font-family: var(--mono);
+  font-size: 0.9em;
+  padding: 0.2em 0.4em;
+  background: var(--code-bg);
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  :root {
+    font-size: 14px;
+  }
+  
+  h1 {
+    font-size: 1.8rem;
+  }
+  
+  #root {
+    padding: 0; 
+  }
+}
